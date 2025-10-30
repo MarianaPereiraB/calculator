@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Cálculo de IMC</title>
+</head>
+
+<body>
+    <header>
+        <h2>Cálculo de IMC</h2>
+    </header>
+
+    <main>
+        <article>
+            IMC é a sigla para Índice de Massa Corpórea, parâmetro adotado pela Organização Mundial de Saúde
+            para calcular o peso ideal de cada pessoa.
+
+            O índice é calculado da seguinte maneira: divide-se o peso do paciente pela sua altura elevada ao
+            quadrado. Diz-se que o indivíduo tem peso normal quando o resultado do IMC está entre 18,5 e 24,9.
+
+            Quer descobrir seu IMC? Insira seu peso e sua altura nos campos abaixo e compare com os índices da
+            tabela. Importante: siga os exemplos e use pontos como separadores.
+        </article>
+
+        <section>
+            <label for="altura">Altura (m):</label>
+            <input type="number" id="altura" placeholder="Ex: 1.75" step="0.01">
+
+            <label for="peso">Peso (kg):</label>
+            <input type="number" id="peso" placeholder="Ex: 70" step="0.1">
+
+            <input type="button" value="Calcular" onclick="calcular()">
+            <input type="button" value="Limpar" onclick="limpar()">
+        </section>
+
+        <h2 id="resultadoTexto"></h2>
+
+        <table border="1">
+            <caption >Tabela de IMC</caption>
+            <thead>
+                <tr>
+                    <th>IMC</th>
+                    <th>Classificação</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Menor que 18,5</td>
+                    <td>Abaixo do peso</td>
+                </tr>
+                <tr>
+                    <td>18,5 - 24,9</td>
+                    <td>Peso normal</td>
+                </tr>
+                <tr>
+                    <td>25 - 29,9</td>
+                    <td>Sobrepeso</td>
+                </tr>
+                <tr>
+                    <td>30 - 34,9</td>
+                    <td>Obesidade grau I</td>
+                </tr>
+                <tr>
+                    <td>35 - 39,9</td>
+                    <td>Obesidade grau II</td>
+                </tr>
+                <tr>
+                    <td>40 ou mais</td>
+                    <td>Obesidade grau III (mórbida)</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </main>
+
+
+    <script src="imc.js"></script>
+</body>
+
+</html>

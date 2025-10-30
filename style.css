@@ -1,0 +1,153 @@
+/* ======== ESTILO GLOBAL ======== */
+:root {
+    --gradiente-primario: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    --gradiente-botao: linear-gradient(135deg, #6a11cb, #2575fc);
+    --gradiente-hover: linear-gradient(135deg, #2575fc, #6a11cb);
+    --texto: #e0e0e0;
+    --destaque: #00bcd4;
+    --vermelho: #ff1744;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: var(--gradiente-primario);
+    color: var(--texto);
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    backdrop-filter: blur(10px);
+}
+
+/* ======== CONTAINER PRINCIPAL ======== */
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    padding: 30px;
+    backdrop-filter: blur(12px);
+}
+
+/* ======== TÍTULO ======== */
+header h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: var(--destaque);
+    background: linear-gradient(90deg, #6a11cb, #2575fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* ======== BOTÕES ======== */
+input[type="button"],
+input[type="submit"],
+input[value="Limpar"] {
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+    background: var(--gradiente-botao);
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+}
+
+input[type="button"]:hover,
+input[type="submit"]:hover {
+    background: var(--gradiente-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(37,117,252,0.5);
+}
+
+input[value="Limpar"] {
+    background: linear-gradient(135deg, #b31217, #e52d27);
+}
+
+input[value="Limpar"]:hover {
+    background: linear-gradient(135deg, #ff1744, #ff5252);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 23, 68, 0.5);
+}
+
+/* ======== RESULTADO ======== */
+#resultadoTexto {
+    text-align: center;
+    font-size: 1.6rem;
+    margin: 25px 0;
+    font-weight: 700;
+    color: var(--texto);
+    text-shadow: 0 0 12px rgba(0,188,212,0.5);
+}
+
+/* ======== TABELA ======== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 1rem;
+    background: rgba(255,255,255,0.08);
+    border-radius: 10px;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+caption {
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: var(--destaque);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+th, td {
+    padding: 14px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+thead {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background: rgba(255,255,255,0.05);
+}
+
+tbody tr:hover {
+    background: rgba(0,188,212,0.15);
+    transition: background 0.3s ease;
+}
+
+/* ======== RESPONSIVIDADE ======== */
+@media (max-width: 600px) {
+    main {
+        padding: 20px;
+        margin: 20px;
+    }
+
+    header h2 {
+        font-size: 1.6rem;
+    }
+
+    input[type="button"],
+    input[type="submit"],
+    input[value="Limpar"] {
+        font-size: 0.9rem;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    table {
+        font-size: 0.9rem;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
